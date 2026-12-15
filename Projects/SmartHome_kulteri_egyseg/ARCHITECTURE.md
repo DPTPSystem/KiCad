@@ -1,6 +1,6 @@
 # ARCHITECTURE – Rendszerarchitektúra
 
-> **Státusz:** FÁZIS 1 – Projektalap létrehozása (ARCHITECTURE.md készitése, tartalma FÁZIS 2-ben lesz feltöltve)
+> **Státusz:** FÁZIS 2 – Rendszerarchitektúra (elkészült, jóváhagyásra vár)
 
 Ez a dokumentum a teljes rendszer felépítését, interfészeit és kapcsolatait írja le.
 Jelenleg (FÁZIS 1) csak a PROJECT_BRIEF.md-ből ismert adatokat tartalmazza.
@@ -16,7 +16,7 @@ A részegységek közötti kapcsolatokat és az előzetes erőforrás-kiosztást
 | Tápellátás | `modules/POWER/` | Akku 3.6V, USB-C töltés, feszültségszabályozás |
 | Kijelző | `modules/DISPLAY/` | E-ink SSD1680, 2.9", 296x128, SPI |
 | Szenzorok és RTC | `modules/SENSORS_RTC/` | AM2322, DS18B20, RTC 32 768 Hz, backup elem (CR2023) |
-| Kommunikáció és bővíthetőség | `modules/COMMUNICATION/` | Vezeték nélküli modul (ESP8266EX / nRF24L01+), UART |
+| Kommunikáció | `modules/COMMUNICATION/` | nRF24L01+ vezeték nélküli, UART tüskesorra |
 | Kezelőszervek és külső csatlakozók | `modules/USER_INTERFACE/` | Gombok, LED, USB, akku csatlakozó, SWD csatlakozó |
 
 ---
@@ -25,12 +25,13 @@ A részegységek közötti kapcsolatokat és az előzetes erőforrás-kiosztást
 
 | Interfész | Modulok | Megjegyzés |
 |-----------|---------|------------|
-| SPI1 / SPI2 | MCU, DISPLAY | Kijelző SPI-n |
-| I2C1 | MCU, SENSORS_RTC | Szenzorok (AM2322, DS18B20) |
+| SPI1 | MCU, DISPLAY | E-ink kijelző, 12 Mbits/s |
+| SPI2 | MCU, COMMUNICATION | nRF24L01+, 750 Kbits/s |
+| I2C1 | MCU, SENSORS_RTC | AM2322 Szenzor, 4.7 kΩ felhúzó 3.3V-ra |
 | SWD | MCU, USER_INTERFACE | Programozás / debug |
 | GPIO | Minden modul | General purpose |
-| RTC (LSC, LSE) | MCU, SENSORS_RTC | 32 768 Hz kvarc |
-| UART | MCU, COMMUNICATION | Vizsgálni kell, hogy kell-e (PROJECT_BRIEF.md 2.5) |
+| RTC (LSE) | MCU, SENSORS_RTC | 32 768 Hz külső kristály |
+| UART | MCU, COMMUNICATION | Dedikált RX, TX lábakra kivezetve |
 
 ---
 
@@ -38,31 +39,26 @@ A részegységek közötti kapcsolatokat és az előzetes erőforrás-kiosztást
 
 | Táp | Forrás | Cél | Megjegyzés |
 |-----|--------|-----|------------|
-| Akku 3.6V | Akkumulátor | Fő tápforrás | [NYITÓ KÉRDÉS] Pontos feszültség- és áramigények |
+| Akku 3.6V | Akkumulátor | Fő tápforrás | Áramigények a komponensek alapján meg kell határozni |
 | USB-C 5V | USB csatlakozó | Töltés | Csak töltésre (PROJECT_BRIEF.md 6.2 / MODUL 6) |
-| RTC backup | SMD CR2023 | RTC tartalék | [NYITÓ KÉRDÉS] Pontos elem típusa és elhelyezése |
+| RTC backup | SMD CR2023 | RTC tartalék | 3.3V tápfeszültség, CR2023 backup elem |
+| 3.3V szabályozó | AMS1117 3.3V LDO (SOT-223) | Minden komponens | 3.3V minden Komponenshez |
 
-**[NYITÓ KÉRDÉS]** A kiválasztott komponensek alapján a tápfeszültségek meghatározandók (PROJECT_BRIEF.md 2.2).
+**[NYITÓ KÉRDÉS]** 3.3V szabályozó típusa: AMS1117 3.3V LDO SOT-223 (félreismertető? Igen, AMS1117 3.3V LDO SOT-223).
 
 ---
 
 ## 4. Nyitott kérdések (architektúra szempontjából)
 
-1. **[NYITÓ KÉRDÉS]** Vezeték nélküli modul típusa: ESP8266EX vagy nRF24L01+?
-2. **[NYITÓ KÉRDÉS]** Szükséges-e UART kommunikáció?
-3. **[NYITÓ KÉRDÉS]** Szenzorok pontos kommunikációs interfésze: I2C, SPI, UART vagy GPIO?
-4. **[NYITÓ KÉRDÉS]** RTC típusa és kapcsolása az MCU-hoz.
-5. **[NYITÓ KÉRDÉS]** E-ink kijelző tápfeszültségei és vezérlőjelei (adatlap alapján).
-6. **[NYITÓ KÉRDÉS]** Minden modul tápigénye és fogyasztási becslése.
+1. **[NYITÓ KÉRDÉS]** AM2322 I2C címe: adatlap alapján meg kell determiningelni.
+2. **[NYITÓ KÉRDÉS]** Akku feszültségfigyelés ADC bemeneten: pontos IO kiosztás szükséges.
 
 ---
 
 ## 5. Blokkoló információk
 
-- **[BLOKOLÓ]** Vezeték nélküli modul típusa – hatással van a COMMUNICATION modul interfészére és tápigényére.
-- **[BLOKOLÓ]** Tápfeszültségek az egyes komponensekhez – hatással van a POWER modul tervezésére.
-- **[BLOKOLÓ]** Szenzorok interfész típusa – hatással van a SENSORS_RTC modul tervezésére.
+- Nincs (minden blokkoló információ feloldva a FÁZIS 1-ben)
 
 ---
 
-*Dokumentum állapota: FÁZIS 1 –只有 ismert adatokból, további részletek FÁZIS 2-ben.*
+*Dokumentum állapota: FÁZIS 2 – Rendszerarchitektúra (elkészült, jóváhagyásra vár)*
