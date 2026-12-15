@@ -40,3 +40,14 @@ Minden új fő komponens kiválasztása előtt:
 ---
 
 *Dokumentum állapota: FÁZIS 1 – összes döntés (D-01…D-06) jóváhagyva. Mechanikai doboz méretei elérhetők a documents/EW029F2.pdf-ben.*
+
+## 4. Modul-specifikus döntések (FÁZIS 3)
+
+### POWER modul – jóváhagyott alkatrészek
+
+| ID | Döntés | Indoklás | Jóváhajtva | Dátum |
+|----|--------|----------|------------|-------|
+| D-07 | Akkumulátor: Li-ion 1 séma, 3.6V / 3.7V | PROJECT_BRIEF.md 2.2: „Akkumlátor 3.6v”, 1 hét/töltés | Felhasználó | 2026. 12. 15. |
+| D-08 | Töltő IC: Li-ion 1 séma USB-C töltő IC | PROJECT_BRIEF.md 2.2: Töltés USB-C | Felhasználó | 2026. 12. 15. |
+| D-09 | 3.3V LDO: AMS1117 3.3V, SOT-223, max 1A | FÁZIS 2 architektúra | Felhasználó | 2026. 12. 15. |
+| D-10 | Elemvédelem: Overcharge / overdischarge / short circuit | PROJECT_BRIEF.md 1.1: biztonságos akkuhasználat | Felhasználó | 2026. 12. 15. |

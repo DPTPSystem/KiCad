@@ -1,6 +1,6 @@
 # DEVELOPMENT_LOG – Fejlesztési napló
 
-> **Státusz:** FÁZIS 1 – Projektalap létrehozása (D-01…D-06 megerősítve)
+> **Státusz:** FÁZIS 3 – Moduláris kapcsolástervezés (MODUL 2 – POWER, folyamatban)
 
 Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladatokat nyomon követ.
 
@@ -32,7 +32,7 @@ Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladato
 | 10 | Mechanikai doboz méretei elérhetők: documents/EW029F2.pdf | — | Felhasználó megerősítése |
 | 11 | UART Kommunikáció megerősítése: Igen, kivezetés tüskesorra | — | Felhasználó döntése |
 | 12 | RTC típusa megerősítése: külső 32 768 kHz kristály, CR2023 backup elem | — | Felhasználó döntése |
-| 13 | E-ink kijelző tápellátása megerősítése: 3.3V, vezérlők is | — | Felhasználó döntése |
+| 14 | POWER modul alkatrészecutablek megerősítése (D-07…D-10) | — | Felhasználó elfogadta |
 
 ---
 
@@ -68,7 +68,15 @@ SmartHome_kulteri_egyseg/
 
 | # | Feladat | Prioritás | Megjegyzés |
 |---|---------|-----------|------------|
-| 1 | FÁZIS 2 – Rendszerarchitektúra megkezdése | Közepes | Minden blokkoló információ feloldva |
+| 1 | Akkumulátor kapacitásának meghatározása (1 hét/töltés) | Magas | POWER modul |
+| 2 | Töltőáramkör megtervezése | Magas | POWER modul |
+| 3 | Feszültségszabályozás (AMS1117 3.3V) | Magas | POWER modul |
+| 4 | Egyéni fogyasztók tápigényének meghatározása | Magas | POWER modul |
+| 5 | Nyugalmi és aktív fogyasztás becslése | Magas | POWER modul |
+| 6 | Várható üzemidő számítása | Magas | POWER modul |
+| 7 | Védelem és biztonságos akkumulátorhasználat | Magas | POWER modul |
+| 8 | FÁZIS 3 – POWER modul lezárása | Közepes | Ellenőrzés és dokumentálás után |
+| 9 | FÁZIS 3 – Következő modul kiválasztása | Közepes | Csak POWER lezárása után |
 
 ---
 
@@ -88,7 +96,8 @@ SmartHome_kulteri_egyseg/
 | — | FÁZIS 1 | D-04 döntés megerősítve: UART Igen, kivezetés tüskesorra (felhasználó döntése) |
 | — | FÁZIS 1 | D-05 döntés megerősítve: külső 32 768 kHz kristály, CR2023 backup elem (felhasználó döntése) |
 | — | FÁZIS 1 | D-06 döntés megerősítve: E-ink kijelző 3.3V tápfeszültség, vezérlők is (felhasználó döntése) |
+| — | FÁZIS 3 | POWER modul alkatrészecutablek megerősítése: D-07…D-10 (felhasználó elfogadta) |
 
 ---
 
-*Dokumentum állapota: FÁZIS 1 – összes döntés (D-01…D-06) jóváhagyva. FÁZIS 1 lezárva, FÁZIS 2-re kész.*
+*Dokumentum állapota: FÁZIS 3 – POWER modul tervezése folyamatban (D-07…D-10 jóváhagyva)*
