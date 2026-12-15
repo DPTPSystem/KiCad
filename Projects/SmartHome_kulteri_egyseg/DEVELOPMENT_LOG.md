@@ -33,6 +33,7 @@ Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladato
 | 11 | UART Kommunikáció megerősítése: Igen, kivezetés tüskesorra | — | Felhasználó döntése |
 | 12 | RTC típusa megerősítése: külső 32 768 kHz kristály, CR2023 backup elem | — | Felhasználó döntése |
 | 14 | POWER modul alkatrészecutablek megerősítése (D-07…D-10) | — | Felhasználó elfogadta |
+| 15 | POWER modul README.md elkészítése (alkatrészek, fogyasztás, üzemidő) | — | FÁZIS 3, POWER modul |
 
 ---
 
@@ -68,15 +69,9 @@ SmartHome_kulteri_egyseg/
 
 | # | Feladat | Prioritás | Megjegyzés |
 |---|---------|-----------|------------|
-| 1 | Akkumulátor kapacitásának meghatározása (1 hét/töltés) | Magas | POWER modul |
-| 2 | Töltőáramkör megtervezése | Magas | POWER modul |
-| 3 | Feszültségszabályozás (AMS1117 3.3V) | Magas | POWER modul |
-| 4 | Egyéni fogyasztók tápigényének meghatározása | Magas | POWER modul |
-| 5 | Nyugalmi és aktív fogyasztás becslése | Magas | POWER modul |
-| 6 | Várható üzemidő számítása | Magas | POWER modul |
-| 7 | Védelem és biztonságos akkumulátorhasználat | Magas | POWER modul |
-| 8 | FÁZIS 3 – POWER modul lezárása | Közepes | Ellenőrzés és dokumentálás után |
-| 9 | FÁZIS 3 – Következő modul kiválasztása | Közepes | Csak POWER lezárása után |
+| 1 | POWER modul lezárása (kapcsolási rajz ellenőrzése) | Közepes | Csak ha szükséges |
+| 2 | Következő modul kiválasztása (MCU / DISPLAY / SENSORS_RTC / COMMUNICATION / USER_INTERFACE) | Közepes | Csak POWER lezárása után |
+| 3 | FÁZIS 4 – Integráció | Közepes | Minden modul lezárása után |
 
 ---
 
@@ -97,7 +92,8 @@ SmartHome_kulteri_egyseg/
 | — | FÁZIS 1 | D-05 döntés megerősítve: külső 32 768 kHz kristály, CR2023 backup elem (felhasználó döntése) |
 | — | FÁZIS 1 | D-06 döntés megerősítve: E-ink kijelző 3.3V tápfeszültség, vezérlők is (felhasználó döntése) |
 | — | FÁZIS 3 | POWER modul alkatrészecutablek megerősítése: D-07…D-10 (felhasználó elfogadta) |
+| — | FÁZIS 3 | POWER modul README.md elkészítése (alkatrészek, fogyasztás, üzemidő-számítás) |
 
 ---
 
-*Dokumentum állapota: FÁZIS 3 – POWER modul tervezése folyamatban (D-07…D-10 jóváhagyva)*
+*Dokumentum állapota: FÁZIS 3 – POWER modul dokumentáció elkészült (README.md). POWER modul folyamatban. Várakozik a következő lépésre.*
