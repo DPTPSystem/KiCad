@@ -2,7 +2,7 @@
 
 ## 1. Projekt alapadatai
 
-**Projekt neve:** [SmartHome_outdor_unit]
+**Projekt neve:** [SmartHome_outdor_unit] 
 **Projekt típusa:** [Hőmérséklet / pátartartalom illetve egyébb hőmérsékleti szenzor adatokat vezeték nélkül vesz/küld, megjelenít]  
 **Hardverplatform:** [STM32F072CB]  
 **Fejlesztési környezet:** KiCad 10.x, Cline, KiCad Agentic MCP  
@@ -10,7 +10,7 @@
 
 ### 1.1. A projekt célja
 
-A projekt célja egy [ESZKÖZ RÖVID LEÍRÁSA] megtervezése.
+A projekt célja egy [külső vezeték nélküli egység létrehozása] megtervezése.
 
 A fejlesztést önálló, jól elkülöníthető hardveres részegységekre kell bontani. Minden részegység külön tervezési és ellenőrzési folyamaton megy keresztül.
 
@@ -31,40 +31,42 @@ Az alábbi lista a teljes eszköz funkcionális felépítését határozza meg. 
 
 ## 2.1. Mikrokontroller
 
-- Típus: [MCU TÍPUSA]
-- Tokozás: [MÉG NEM KIVÁLASZTOTT / KONKRÉT TÍPUS]
+- Típus: [STM32F072CB]
+- Tokozás: [LQFP48]
 - Feladat: a teljes eszköz vezérlése.
-- Elvárt perifériák: SPI, I2C, UART, GPIO.
-- Programozás és hibakeresés: [SWD / EGYÉB]
+- Elvárt perifériák: RCC, RTC (LSC, LSE, Cristal/Ceramic resonator), SWD, SPI1-2, I2C1, GPIO.
+- Programozás és hibakeresés: [SWD]
+- saját belső orajel 48Mhz
 
 ## 2.2. Tápellátás
 
-- Energiaforrás: [AKKUMULÁTOR / HÁLÓZATI TÁP]
-- Elvárt üzemidő: [CÉL]
-- Töltés: [KÖVETELMÉNY]
+- Energiaforrás: [Akkumlátor 3.6v / 5v-os telefont USB C táp]
+- Elvárt üzemidő: [Folyamatos, 1 hét/töltés]
+- Töltés: [USB C]
 - Tápfeszültségek: a kiválasztott komponensek alapján meghatározandók.
-- Fogyasztásoptimalizálás: kiemelt követelmény.
+- Fogyasztásoptimalizálás: kiemelt követelmény, (nRF figyel, IRQ ébreszti hardvert)
 
 ## 2.3. Kijelző
 
-- Típus: [KIJELZŐ TÍPUSA]
-- Interfész: [SPI / I2C / EGYÉB]
-- Méret: [MÉRET]
-- Felbontás: [FELBONTÁS]
+- Típus: [E-ink SSD1680]
+- Interfész: [SPI]
+- Méret: [2.9 inch]
+- Felbontás: [296x128]
 - Tápellátás és vezérlőjelek: az adatlap alapján meghatározandók.
+- Csatlakozás: 24P 0.5-ös szalagkábel csatlakozó
 
 ## 2.4. Szenzorok és valós idejű óra
 
-- Szenzorok: [SENSOROK TÍPUSA]
-- Kommunikáció: [I2C / SPI / GPIO]
-- RTC: önálló valós idejű óra.
-- Tartalék energiaellátás: külön backup elem vagy más megoldás.
+- Szenzorok: [AM2322, DS18B20]
+- Kommunikáció: [UART / SPI / I2C / GPIO]
+- RTC: önálló valós idejű óra, 32 768 kvarc.
+- Tartalék energiaellátás: külön backup elem, SMD CR2023 vagy kisebb.
 
 ## 2.5. Kommunikáció és bővíthetőség
 
-- UART kommunikáció.
-- [VEZETÉK NÉLKÜLI MODUL]
-- Későbbi bővíthetőség biztosítása.
+- UART kommunikáció, vizsgálni kell, hogy kell e
+- [ESP8266EX modul vagy nRF24L01+ modul, mind kettő 8 lábú kimenettel]
+- Későbbi bővíthetőség biztosítása, maradék nem használt IO portok kivezetése tüskesorra
 - A nem használt perifériák számára szükség esetén hozzáférhető csatlakozási pontok.
 
 ## 2.6. Kezelőszervek és csatlakozók
@@ -78,11 +80,12 @@ Az alábbi lista a teljes eszköz funkcionális felépítését határozza meg. 
 
 ## 2.7. Mechanikai követelmények
 
-- Doboz: [DOBOZ TÍPUSA]
-- Maximális NYÁK-méret: [MÉRETEK]
-- Rögzítési pontok: [ADATOK]
-- Kijelző és kezelőszervek pozíciója: [ADATOK]
-- Csatlakozók hozzáférhetősége: [KÖVETELMÉNYEK]
+- Doboz: [EW029F2]
+- Maximális NYÁK-méret: [EW029F2]
+- Rögzítési pontok: [EW029F2]
+- Kijelző és kezelőszervek pozíciója: [EW029F2]
+- Csatlakozók hozzáférhetősége: [Nyák alsó részére teszünk minden elérhető csatlakozót, dobozt majd azon a részen kialakítom]
+- Pontos részletes doboz méretek a documents mappában EW029F2.pdf-ben.
 
 A mechanikai tervezés csak a szükséges méretek és pozíciók rendelkezésre állása után kezdhető meg.
 
@@ -117,7 +120,9 @@ A projektet az alábbi logikai felépítés szerint kell létrehozni.
 │   ├── application_notes/
 │   └── mechanical/
 │
-└── manufacturing/
+├── manufacturing/
+│
+└── documents/
 ```
 
 ### 3.1. Központi dokumentumok
@@ -266,7 +271,7 @@ Feladatkör:
 - Beállítógombok.
 - Reset gomb.
 - Állapotjelző LED.
-- USB csatlakozó.
+- USB csatlakozó, csak töltésre
 - Akkumulátorcsatlakozó.
 - Programozói/debug csatlakozó.
 - ESD- és egyéb szükséges védelem.
@@ -427,6 +432,6 @@ Ne helyettesíts ismeretlen vagy nem elérhető alkatrészt önkényesen.
 **Aktuális modul:** [MODUL]  
 **Állapot:** [NEM KEZDŐDÖTT / FOLYAMATBAN / ELLENŐRZÉS / JÓVÁHAGYVA / LEZÁRVA]
 
-A fejlesztés során mindig csak az itt megjelölt aktuális feladatot végezd el.
+A fejlesztés során készíts fejelsztési naplót is, fázisonként a fentebbi módon jelőld.
 
 A következő modulra vagy fázisra kizárólag a felhasználó jóváhagyása után léphetsz tovább.

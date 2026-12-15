@@ -2,7 +2,7 @@ Olvasd el a projekt gyökérkönyvtárában található `PROJECT_BRIEF.md` dokum
 
 **Jelenlegi feladat: kizárólag a projekt alapstruktúrájának létrehozása.**
 
-Hozd létre a dokumentumban meghatározott projektmappákat és az alábbi központi dokumentumokat:
+Hozd létre a dokumentumban meghatározott projektmappákat, ha azok még nem léteznek és az alábbi központi dokumentumokat:
 
 - `REQUIREMENTS.md`
 - `ARCHITECTURE.md`
@@ -22,6 +22,7 @@ A dokumentumokba kizárólag a jelenleg ismert információkat írd be. A még n
 7. Ne tölts be minden MCP toolsetet.
 8. Ne listázd újra a teljes MCP-eszközkészletet.
 9. Ne hozz önálló műszaki döntéseket.
+10. Törekedj a kötséghatékony munkára, de szemelőtt tartva a munőséget és minimalizáld a hiba lehetőséget.
 
 Csak a szükséges mappákat és központi dokumentumokat hozd létre.
 
