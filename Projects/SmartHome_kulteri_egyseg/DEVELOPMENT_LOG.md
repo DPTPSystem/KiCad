@@ -1,6 +1,6 @@
 # DEVELOPMENT_LOG – Fejlesztési napló
 
-> **Státusz:** FÁZIS 3 – Moduláris kapcsolástervezés (MODUL 6 – USER_INTERFACE, folyamatban)
+> **Státusz:** FÁZIS 3 – Moduláris kapcsolástervezés (MODUL 4 – SENSORS_RTC, folyamatban)
 
 Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladatokat nyomon követ.
 
@@ -35,7 +35,7 @@ Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladato
 | 14 | POWER modul alkatrészecutablek megerősítése (D-07…D-10) | — | Felhasználó elfogadta |
 | 15 | POWER modul README.md elkészítése (alkatrészek, fogyasztás, üzemidő) | — | FÁZIS 3, POWER modul |
 | 16 | COMMUNICATION modul alkatrészecutablek megerősítése (D-11, D-12) | — | Felhasználó elfogadta |
-| 17 | DISPLAY modul alkatrészecutablek megerősítése (D-13) | — | Felhasználó elfogadta |
+| 18 | SENSORS_RTC README.md elkészítése (I2C cím, resistorok, kristály) | — | FÁZIS 4, SENSORS_RTC modul |
 | 18 | USER_INTERFACE modul alkatrészecutablek megerősítése (D-14…D-20) | — | Felhasználó elfogadta |
 
 ---
@@ -101,4 +101,4 @@ SmartHome_kulteri_egyseg/
 
 ---
 
-*Dokumentum állapota: FÁZIS 3 – DISPLAY modul alkatrészecutablek jóváhagyva (D-13). DISPLAY README.md készítésre vár.*
+*Dokumentum állapota: FÁZIS 3 – SENSORS_RTC modul alkatrészecutablek jóváhagyva (D-21..D-25). SENSORS_RTC README.md készítésre vár.*
