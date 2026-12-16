@@ -64,3 +64,15 @@ Minden új fő komponens kiválasztása előtt:
 | ID | Döntés | Indoklás | Jóváhajtva | Dátum |
 |----|--------|----------|------------|-------|
 | D-13 | E-ink kijelző: SSD1680, 2.9 inch, 296x128 felbontás, SPI | PROJECT_BRIEF.md 2.3 | Felhasználó | 2026. 12. 15. |
+
+### USER_INTERFACE modul – jóváhagyott alkatrészek
+
+| ID | Döntés | Indoklás | Jóváhajtva | Dátum |
+|----|--------|----------|------------|-------|
+| D-14 | Beállítógombok mechanikai gombok | PROJECT_BRIEF.md 2.6: „Beállítógombok” | Felhasználó | 2026. 12. 15. |
+| D-15 | Reset gomb | PROJECT_BRIEF.md 2.6: „Reset gomb” | Felhasználó | 2026. 12. 15. |
+| D-16 | Állapotjelző LED | PROJECT_BRIEF.md 2.6: „Állapotjelző LED” | Felhasználó | 2026. 12. 15. |
+| D-17 | USB csatlakozó (csak töltésre) | PROJECT_BRIEF.md 2.6: „USB csatlakozás, csak töltésre” | Felhasználó | 2026. 12. 15. |
+| D-18 | Akkumulátorcsatlakozó | PROJECT_BRIEF.md 2.6: „Akkumulátorcsatlakozó” | Felhasználó | 2026. 12. 15. |
+| D-19 | SWD csatlakozó 1x4-es pin: GND, SWCLK, SWDIO, VCC 3.3V | PROJECT_BRIEF.md 2.1: „SWD” | Felhasználó | 2026. 12. 15. |
+| D-20 | ESD védelem (sáv / TVS díoxid) | PROJECT_BRIEF.md 2.6: „ESD és egyéb szükséges védelem” | Felhasználó | 2026. 12. 15. |

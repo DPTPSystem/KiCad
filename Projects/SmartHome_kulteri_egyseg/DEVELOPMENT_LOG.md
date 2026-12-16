@@ -1,6 +1,6 @@
 # DEVELOPMENT_LOG – Fejlesztési napló
 
-> **Státusz:** FÁZIS 3 – Moduláris kapcsolástervezés (MODUL 3 – DISPLAY, folyamatban)
+> **Státusz:** FÁZIS 3 – Moduláris kapcsolástervezés (MODUL 6 – USER_INTERFACE, folyamatban)
 
 Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladatokat nyomon követ.
 
@@ -36,6 +36,7 @@ Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladato
 | 15 | POWER modul README.md elkészítése (alkatrészek, fogyasztás, üzemidő) | — | FÁZIS 3, POWER modul |
 | 16 | COMMUNICATION modul alkatrészecutablek megerősítése (D-11, D-12) | — | Felhasználó elfogadta |
 | 17 | DISPLAY modul alkatrészecutablek megerősítése (D-13) | — | Felhasználó elfogadta |
+| 18 | USER_INTERFACE modul alkatrészecutablek megerősítése (D-14…D-20) | — | Felhasználó elfogadta |
 
 ---
 
