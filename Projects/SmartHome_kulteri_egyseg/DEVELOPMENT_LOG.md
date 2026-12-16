@@ -1,6 +1,8 @@
 # DEVELOPMENT_LOG – Fejlesztési napló
 
-> **Státusz:** FÁZIS 3 – Moduláris kapcsolástervezés (MODUL 4 – SENSORS_RTC, folyamatban)
+> **Státusz:** FÁZIS 4 – Rendszerintegráció (KiCad projekt létrehozva)
+
+A FÁZIS 4 – Rendszerintegráció alatt a következő lépések készültek:
 
 Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladatokat nyomon követ.
 
@@ -36,6 +38,9 @@ Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladato
 | 15 | POWER modul README.md elkészítése (alkatrészek, fogyasztás, üzemidő) | — | FÁZIS 3, POWER modul |
 | 16 | COMMUNICATION modul alkatrészecutablek megerősítése (D-11, D-12) | — | Felhasználó elfogadta |
 | 18 | SENSORS_RTC README.md elkészítése (I2C cím, resistorok, kristály) | — | FÁZIS 4, SENSORS_RTC modul |
+| 19 | FÁZIS 4 – Rendszerintegráció kezdeményezése | — | Nyitott GPIO lábak tesztként fenntartva |
+| 20 | KiCad projekt létrehozása (kicad_pro, kicad_sch, kicad_pcb) | — | FÁZIS 4, projektalap |
+| 21 | Schematik felvétele (modulok hozzáadása) | — | FÁZIS 4, schematikus tervezés |
 | 18 | USER_INTERFACE modul alkatrészecutablek megerősítése (D-14…D-20) | — | Felhasználó elfogadta |
 
 ---
@@ -101,4 +106,4 @@ SmartHome_kulteri_egyseg/
 
 ---
 
-*Dokumentum állapota: FÁZIS 3 – SENSORS_RTC modul alkatrészecutablek jóváhagyva (D-21..D-25). SENSORS_RTC README.md készítésre vár.*
+*Dokumentum állapota: FÁZIS 4 – KiCad projekt létrehozva (kicad_pro, kicad_sch, kicad_pcb), schematikus tervezés folyamatban.*
