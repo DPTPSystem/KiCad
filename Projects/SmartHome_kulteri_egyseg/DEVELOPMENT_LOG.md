@@ -1,6 +1,6 @@
 # DEVELOPMENT_LOG – Fejlesztési napló
 
-> **Státusz:** FÁZIS 3 – Moduláris kapcsolástervezés (MODUL 2 – POWER, folyamatban)
+> **Státusz:** FÁZIS 3 – Moduláris kapcsolástervezés (MODUL 5 – COMMUNICATION, folyamatban)
 
 Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladatokat nyomon követ.
 
@@ -34,6 +34,7 @@ Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladato
 | 12 | RTC típusa megerősítése: külső 32 768 kHz kristály, CR2023 backup elem | — | Felhasználó döntése |
 | 14 | POWER modul alkatrészecutablek megerősítése (D-07…D-10) | — | Felhasználó elfogadta |
 | 15 | POWER modul README.md elkészítése (alkatrészek, fogyasztás, üzemidő) | — | FÁZIS 3, POWER modul |
+| 16 | COMMUNICATION modul alkatrészecutablek megerősítése (D-11, D-12) | — | Felhasználó elfogadta |
 
 ---
 
@@ -69,9 +70,10 @@ SmartHome_kulteri_egyseg/
 
 | # | Feladat | Prioritás | Megjegyzés |
 |---|---------|-----------|------------|
-| 1 | POWER modul lezárása (kapcsolási rajz ellenőrzése) | Közepes | Csak ha szükséges |
-| 2 | Következő modul kiválasztása (MCU / DISPLAY / SENSORS_RTC / COMMUNICATION / USER_INTERFACE) | Közepes | Csak POWER lezárása után |
-| 3 | FÁZIS 4 – Integráció | Közepes | Minden modul lezárása után |
+| 1 | COMMUNICATION modul README.md elkészítése (nRF24L01+, UART, SPI2) | Magas | FÁZIS 3, COMMUNICATION modul |
+| 2 | COMMUNICATION modul lezárása | Közepes | Ellenőrzés után |
+| 3 | Következő modul kiválasztása (MCU / DISPLAY / SENSORS_RTC / USER_INTERFACE) | Közepes | Csak COMMUNICATION lezárása után |
+| 4 | FÁZIS 4 – Integráció | Közepes | Minden modul lezárása után |
 
 ---
 
@@ -93,7 +95,8 @@ SmartHome_kulteri_egyseg/
 | — | FÁZIS 1 | D-06 döntés megerősítve: E-ink kijelző 3.3V tápfeszültség, vezérlők is (felhasználó döntése) |
 | — | FÁZIS 3 | POWER modul alkatrészecutablek megerősítése: D-07…D-10 (felhasználó elfogadta) |
 | — | FÁZIS 3 | POWER modul README.md elkészítése (alkatrészek, fogyasztás, üzemidő-számítás) |
+| — | FÁZIS 3 | COMMUNICATION modul alkatrészecutablek megerősítése: D-11, D-12 (felhasználó elfogadta) |
 
 ---
 
-*Dokumentum állapota: FÁZIS 3 – POWER modul dokumentáció elkészült (README.md). POWER modul folyamatban. Várakozik a következő lépésre.*
+*Dokumentum állapota: FÁZIS 3 – COMMUNICATION modul alkatrészecutablek jóváhagyva (D-11, D-12). README.md készítésre vár.*

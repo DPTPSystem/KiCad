@@ -51,3 +51,10 @@ Minden új fő komponens kiválasztása előtt:
 | D-08 | Töltő IC: Li-ion 1 séma USB-C töltő IC | PROJECT_BRIEF.md 2.2: Töltés USB-C | Felhasználó | 2026. 12. 15. |
 | D-09 | 3.3V LDO: AMS1117 3.3V, SOT-223, max 1A | FÁZIS 2 architektúra | Felhasználó | 2026. 12. 15. |
 | D-10 | Elemvédelem: Overcharge / overdischarge / short circuit | PROJECT_BRIEF.md 1.1: biztonságos akkuhasználat | Felhasználó | 2026. 12. 15. |
+
+### COMMUNICATION modul – jóváhagyott alkatrészek
+
+| ID | Döntés | Indoklás | Jóváhajtva | Dátum |
+|----|--------|----------|------------|-------|
+| D-11 | Vezeték nélküli modul: nRF24L01+ (SPI2 interfészen) | D-01 döntés, PROJECT_BRIEF.md 2.5 | Felhasználó | 2026. 12. 15. |
+| D-12 | UART kivezetés: dedikált MCU GPIO lábakra (TX, RX) | D-04 döntés, PROJECT_BRIEF.md 2.5 | Felhasználó | 2026. 12. 15. |
