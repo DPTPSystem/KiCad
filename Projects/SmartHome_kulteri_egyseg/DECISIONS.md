@@ -58,3 +58,9 @@ Minden új fő komponens kiválasztása előtt:
 |----|--------|----------|------------|-------|
 | D-11 | Vezeték nélküli modul: nRF24L01+ (SPI2 interfészen) | D-01 döntés, PROJECT_BRIEF.md 2.5 | Felhasználó | 2026. 12. 15. |
 | D-12 | UART kivezetés: dedikált MCU GPIO lábakra (TX, RX) | D-04 döntés, PROJECT_BRIEF.md 2.5 | Felhasználó | 2026. 12. 15. |
+
+### DISPLAY modul – jóváhagyott alkatrészek
+
+| ID | Döntés | Indoklás | Jóváhajtva | Dátum |
+|----|--------|----------|------------|-------|
+| D-13 | E-ink kijelző: SSD1680, 2.9 inch, 296x128 felbontás, SPI | PROJECT_BRIEF.md 2.3 | Felhasználó | 2026. 12. 15. |

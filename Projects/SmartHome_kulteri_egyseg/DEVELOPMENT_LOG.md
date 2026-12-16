@@ -1,6 +1,6 @@
 # DEVELOPMENT_LOG – Fejlesztési napló
 
-> **Státusz:** FÁZIS 3 – Moduláris kapcsolástervezés (MODUL 5 – COMMUNICATION, folyamatban)
+> **Státusz:** FÁZIS 3 – Moduláris kapcsolástervezés (MODUL 3 – DISPLAY, folyamatban)
 
 Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladatokat nyomon követ.
 
@@ -35,6 +35,7 @@ Ez a dokumentum a fejlesztés előrehaladását, elvégzett és függő feladato
 | 14 | POWER modul alkatrészecutablek megerősítése (D-07…D-10) | — | Felhasználó elfogadta |
 | 15 | POWER modul README.md elkészítése (alkatrészek, fogyasztás, üzemidő) | — | FÁZIS 3, POWER modul |
 | 16 | COMMUNICATION modul alkatrészecutablek megerősítése (D-11, D-12) | — | Felhasználó elfogadta |
+| 17 | DISPLAY modul alkatrészecutablek megerősítése (D-13) | — | Felhasználó elfogadta |
 
 ---
 
@@ -99,4 +100,4 @@ SmartHome_kulteri_egyseg/
 
 ---
 
-*Dokumentum állapota: FÁZIS 3 – COMMUNICATION modul alkatrészecutablek jóváhagyva (D-11, D-12). README.md készítésre vár.*
+*Dokumentum állapota: FÁZIS 3 – DISPLAY modul alkatrészecutablek jóváhagyva (D-13). DISPLAY README.md készítésre vár.*
