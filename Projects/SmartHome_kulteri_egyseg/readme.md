@@ -12,11 +12,10 @@
 * AI model: Ha találok megfelelőt, mert a Nemoton 3.5 semmire nem való
 
 # Figyelmeztetés
-Az itt közölt adatok, kódok és fejlesztési utmutatók csak tájékoztató jellegűek, főként saját magamnak
-szántam, felelősséget és garanciát értük nem vállalok.
+Az itt közölt adatok, kódok és fejlesztési utmutatók csak tájékoztató jellegűek, főként saját magamnak szántam, felelősséget és garanciát értük nem vállalok.
 
 ## 1. Projekt célja
-Egy kis méretű, akkumulátoros kültéri elektronikai egység fejlesztése STM32 mikrokontrollerrel. Az eszköz vezeték nélküli kommunikációt, hőmérséklet- és páratartalom-mérést, valamint információk megjelenítését biztosítja egy 2,9 hüvelykes E-Ink kijelzőn. A projekt elsődleges célja egy működőképes otthoni prototípus elkészítése és tesztelése. 
+Egy kis méretű, akkumulátoros kültéri elektronikai egység fejlesztése STM32 mikrokontrollerrel. Az eszköz vezeték nélküli kommunikációt, hőmérséklet- és páratartalom-mérést, valamint információk megjelenítését biztosítja egy 2,9 hüvelykes E-Ink kijelzőn. A projekt elsődleges célja egy működőképes otthoni elektronika prototípus elkészítése és tesztelése. 
 
 ## 2. Tervezett hardverelemek
 
