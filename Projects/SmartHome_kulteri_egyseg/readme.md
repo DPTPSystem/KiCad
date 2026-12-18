@@ -1,12 +1,22 @@
-# Kültéri egység – E-Ink prototípus
+# Outdoor degrees and humidity unit 2026
+* DPTP System - Outdoor degrees and humidity unit 2026
+* title:		main program, Smart display
+* autor:		DPTP System - Tóth Péter
+* project:		STM32F072CB + 2.9" E-Paper
+* pcb created:	2026-12-18
+* email:		don_peter[kukac]freemail[pont]hu
+* device:		Special adapter and develop device
+* platform:		STM32CubeMX 6.4, STM32CubeIDE 1.14.1, C Code
+* mcu:		    STM32F072CBT6, ARM Cortex-M0, 48 MHz, 16 KB SRAM, 128 KB Flash (124 KB firmware, 4 KB adatok)
+* AI-assisted development: GitHub + Clien
+* AI model: Ha találok megfelelőt, mert a Nemoton 3.5 semmire nem való
+
+# Figyelmeztetés
+Az itt közölt adatok, kódok és fejlesztési utmutatók csak tájékoztató jellegűek, főként saját magamnak
+szántam, felelősséget és garanciát értük nem vállalok.
 
 ## 1. Projekt célja
-
-Egy kis méretű, akkumulátoros kültéri elektronikai egység fejlesztése STM32 mikrokontrollerrel.
-
-Az eszköz vezeték nélküli kommunikációt, hőmérséklet- és páratartalom-mérést, valamint információk megjelenítését biztosítja egy 2,9 hüvelykes E-Ink kijelzőn.
-
-A projekt elsődleges célja egy működőképes otthoni prototípus elkészítése és tesztelése.
+Egy kis méretű, akkumulátoros kültéri elektronikai egység fejlesztése STM32 mikrokontrollerrel. Az eszköz vezeték nélküli kommunikációt, hőmérséklet- és páratartalom-mérést, valamint információk megjelenítését biztosítja egy 2,9 hüvelykes E-Ink kijelzőn. A projekt elsődleges célja egy működőképes otthoni prototípus elkészítése és tesztelése. 
 
 ## 2. Tervezett hardverelemek
 
